@@ -1,1 +1,0 @@
-Leafcutter is first and foremost a flat file CMS. This means you build your content by editing a directory full of source files (generally Markdown files and images will make up the bulk of it), and Leafcutter does the work of transforming all that into a functioning website.
